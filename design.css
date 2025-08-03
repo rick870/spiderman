@@ -1,0 +1,53 @@
+.head {
+    position: relative;
+    background-image:
+    linear-gradient(transparent 49%,
+    black 50%,
+     transparent 50%),
+
+    linear-gradient(-45deg, transparent 49%,
+    black 50%,
+     transparent 50%),
+
+    linear-gradient(45deg, transparent 49%,
+    black 50%,
+     transparent 50%),
+
+    linear-gradient(90deg, transparent 49%,
+    black 50%,
+     transparent 50%),
+    
+    repeating-radial-gradient(
+        rgb(200,25,25) 0%,
+        rgb(200,25,25) 10%,
+        rgb(0,0,0) 11%,
+        rgb(200,25,25) 12%
+    );
+    
+  width: 600px;  
+  padding-top: 50px;
+  padding-bottom: 300px;
+  border-radius: 40%;
+  border-bottom-left-radius: 50%;
+  border-bottom-right-radius: 50%;
+}
+.black {
+    width: 300px;
+    height: 400px;
+    background: linear-gradient(36deg,
+        black 45%, transparent 45%);
+    border-radius: 50%;
+    margin-left: 30px;
+
+}
+.white {
+    width: 200px;
+    height: 300px;
+    margin-top: 80px;
+    margin-left: 40px;
+    position: absolute;
+    background: linear-gradient(36deg,
+        white 45%, transparent 45%);
+    border-radius: 50%;
+   
+}
